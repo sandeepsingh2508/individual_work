@@ -1,0 +1,32 @@
+node_modules/
+.env
+.DS_Store
+*.log
+uploads/*
+!uploads/.gitkeep
+.pm2/
+
+# Database maintenance scripts (local only)
+scripts/
+db-scripts/
+
+# Claude AI session files
+.claude/
+
+# Temp/debug files
+*.local-backup
+sync-mandate-data.js
+check-emandate.js
+collection-system-implementation.json
+razorpay-verification-results.json
+SAMPLE_CUSTOMER_*.json
+
+# Generated files
+src/generated/
+
+# Test reports and data
+CREDEAU_COLLECTION_REPORTS/
+
+# SSL certificates (local)
+*.pem
+rds-combined-ca-bundle.pem
